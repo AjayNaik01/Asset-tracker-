@@ -8,15 +8,6 @@ client-2/dist/
 client-2/build/
 server/dist/
 
-# Environment variables (Crucial for security)
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-client-2/.env
-server/.env
-
 # Local development files
 .DS_Store
 *.log
